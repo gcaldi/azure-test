@@ -1,0 +1,17 @@
+attrs==25.3.0
+cattrs==25.1.1
+cdktf==0.21.0
+cdktf-cdktf-provider-azurerm==14.7.1
+constructs==10.4.2
+importlib_resources==6.5.2
+iniconfig==2.1.0
+jsii==1.113.0
+packaging==25.0
+pluggy==1.6.0
+publication==0.0.3
+Pygments==2.19.2
+pytest==8.4.1
+python-dateutil==2.9.0.post0
+six==1.17.0
+typeguard==2.13.3
+typing_extensions==4.14.1

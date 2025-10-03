@@ -1,0 +1,22 @@
+# Configuration for different environments
+environments:
+  dev:
+    resource_group: "data-platform-dev-rg"
+    function_app: "func-azure-dev-001"
+    app_service_plan: "asp-azure-dev-001"
+    storage_account: "stazuredev001"
+    location: "westeurope"
+  
+  staging:
+    resource_group: "data-platform-staging-rg"
+    function_app: "func-azure-staging-001"
+    app_service_plan: "asp-azure-staging-001"
+    storage_account: "stazurestaging001"
+    location: "westeurope"
+  
+  prod:
+    resource_group: "data-platform-prod-rg"
+    function_app: "func-azure-prod-001"
+    app_service_plan: "asp-azure-prod-001"
+    storage_account: "stazureprod001"
+    location: "westeurope"
